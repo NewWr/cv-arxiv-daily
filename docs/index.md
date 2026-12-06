@@ -2,17 +2,20 @@
 layout: default
 ---
 
-## Updated on 2026.12.01
+## Updated on 2026.12.06
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## CLIP Prompt Learning
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Energy bookkeeping in black-hole growth**|S. -R. Zhang et.al.|[2612.03518](http://arxiv.org/abs/2612.03518)|null|
+|**2026-12-02**|**Semi-convection in a rotating spherical shell at low Rayleigh numbers**|Yue-Kin Tsang et.al.|[2612.03430](http://arxiv.org/abs/2612.03430)|null|
+|**2026-12-01**|**OrbitSift: Linking, Vetting and Archival Extension of Outer Solar System Orbits from Single-Night Catalogue Detections**|Gioele Cerati et.al.|[2612.01499](http://arxiv.org/abs/2612.01499)|null|
 |**2026-11-30**|**A Circumplanetary Pebble Disk around a Three-Earth-Mass Protoplanet in a Wind-Launching Non-ideal MHD Disk**|Chun-Yen Hsu et.al.|[2611.41620](http://arxiv.org/abs/2611.41620)|null|
 |**2026-11-30**|**Interpreting Driving World Models with Spatial Block-Sparse Features**|Yide Tao et.al.|[2611.41523](http://arxiv.org/abs/2611.41523)|null|
 |**2026-11-27**|**Predicted Spins of Galactic Satellite Systems and How to Observe Them**|Luke Y. Xia et.al.|[2611.38267](http://arxiv.org/abs/2611.38267)|null|
-|**2026-11-26**|**Long-period Giant Companions to HD 361, HD 196068, and HD 203432: Joint RV and Astrometric Constraints**|Yiyun Wu et.al.|[2611.35711](http://arxiv.org/abs/2611.35711)|null|
+|**2026-12-01**|**Long-period Giant Companions to HD 361, HD 196068, and HD 203432: Joint RV and Astrometric Constraints**|Yiyun Wu et.al.|[2611.35711](http://arxiv.org/abs/2611.35711)|null|
 |**2026-11-25**|**Decomposition algorithms for rational curves on real classical groups**|Yifan Li et.al.|[2611.33837](http://arxiv.org/abs/2611.33837)|null|
 |**2026-11-23**|**Enhancing eccentricity through tidal resonance in binary neutron star systems**|Ivan Markin et.al.|[2611.31172](http://arxiv.org/abs/2611.31172)|null|
 |**2026-11-23**|**POMA: Beyond Final Flags -- Process-Level Evaluation of Base LLMs in Vulnerability Exploitation**|Gufeng Zhang et.al.|[2611.30590](http://arxiv.org/abs/2611.30590)|null|
@@ -207,6 +210,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**RAPID: How to distill models in-domain (fast)**|Felix B. Mueller et.al.|[2612.06138](http://arxiv.org/abs/2612.06138)|null|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|null|
+|**2026-12-03**|**Resume optimization with large language models disrupts candidate rankings in recruitment**|Marzio Di Vece et.al.|[2612.05930](http://arxiv.org/abs/2612.05930)|null|
+|**2026-12-03**|**Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks**|Hon Ming Yam et.al.|[2612.05397](http://arxiv.org/abs/2612.05397)|null|
+|**2026-12-03**|**When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection**|Wenyang Liu et.al.|[2612.05319](http://arxiv.org/abs/2612.05319)|null|
+|**2026-12-03**|**GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation**|Chuang Jia et.al.|[2612.05237](http://arxiv.org/abs/2612.05237)|null|
+|**2026-12-03**|**HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space**|Mirlan Karimov et.al.|[2612.04834](http://arxiv.org/abs/2612.04834)|null|
+|**2026-12-03**|**Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning**|Bomin Wei et.al.|[2612.04778](http://arxiv.org/abs/2612.04778)|null|
+|**2026-12-02**|**ICCF: Learning In Context Consistent Features via Discriminative Objective**|Bartosz Świrta et.al.|[2612.03826](http://arxiv.org/abs/2612.03826)|null|
 |**2026-11-30**|**Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data**|Randall Balestriero et.al.|[2611.41696](http://arxiv.org/abs/2611.41696)|null|
 |**2026-11-30**|**GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction**|Adriano Donninelli et.al.|[2611.41536](http://arxiv.org/abs/2611.41536)|null|
 |**2026-11-30**|**GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion**|Andrey Chugunov et.al.|[2611.41506](http://arxiv.org/abs/2611.41506)|null|
@@ -579,6 +592,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**MINDI: The Missing Instance Dimension in Visual Foundation Models**|Florent Chiaroni et.al.|[2612.06304](http://arxiv.org/abs/2612.06304)|null|
+|**2026-12-03**|**RAPID: How to distill models in-domain (fast)**|Felix B. Mueller et.al.|[2612.06138](http://arxiv.org/abs/2612.06138)|null|
+|**2026-12-02**|**SCULPT: Selective Consensus Unlearning via Layer-Scaled Pooled Task-Vectors for Trustworthy Vision Transformers**|Martinus Grady Naftali et.al.|[2612.04689](http://arxiv.org/abs/2612.04689)|null|
+|**2026-12-02**|**Beyond Pixel-wise Supervision: Local Structure Regularization for Semantic Segmentation**|Wei Huang et.al.|[2612.04084](http://arxiv.org/abs/2612.04084)|null|
+|**2026-12-02**|**From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps**|Lingyu Zhang et.al.|[2612.04066](http://arxiv.org/abs/2612.04066)|null|
+|**2026-12-02**|**SliceHeads: A Python Package for Benchmarking Classification Heads on Frozen 2D Vision Foundation Model Embeddings for Volumetric Medical Imaging**|Moshe Amitay et.al.|[2612.03422](http://arxiv.org/abs/2612.03422)|null|
+|**2026-12-01**|**What and Where: Side-Decoupled Language-Image Pre-Training**|Jinghua Hou et.al.|[2612.02243](http://arxiv.org/abs/2612.02243)|null|
+|**2026-12-01**|**FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation**|Tianwei Shen et.al.|[2612.02196](http://arxiv.org/abs/2612.02196)|null|
+|**2026-12-02**|**CoG-Bio:Adapting Vision Foundation Models for Structured Ultrasound Biometry**|Minghao Kong et.al.|[2612.01347](http://arxiv.org/abs/2612.01347)|null|
+|**2026-12-01**|**Individual-plant snap bean yield estimation from smartphone RGB images under agrivoltaic shading using canopy traits and frozen DINOv2 embeddings**|Justin Jinchuan Zheng et.al.|[2612.00745](http://arxiv.org/abs/2612.00745)|null|
 |**2026-11-30**|**It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models**|Giorgos Petsangourakis et.al.|[2611.41864](http://arxiv.org/abs/2611.41864)|null|
 |**2026-11-30**|**The Interplay of Demographic Composition and Supervision Budgets in Medical Imaging Foundation Models**|Oscar Jimenez-del-Toro et.al.|[2611.41462](http://arxiv.org/abs/2611.41462)|null|
 |**2026-11-30**|**ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution**|Yaqi Li et.al.|[2611.41318](http://arxiv.org/abs/2611.41318)|null|
@@ -942,6 +965,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation**|Jintao Zhu et.al.|[2612.05878](http://arxiv.org/abs/2612.05878)|null|
+|**2026-12-03**|**Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data**|Leonid Mill et.al.|[2612.05295](http://arxiv.org/abs/2612.05295)|null|
+|**2026-12-03**|**GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation**|Chuang Jia et.al.|[2612.05237](http://arxiv.org/abs/2612.05237)|null|
+|**2026-12-03**|**Fisher Information-Assisted Wasserstein Attention Mechanism for Image Segmentation in Multiclass Fundus Lesion**|V. N. V. Ratna Shyam et.al.|[2612.05156](http://arxiv.org/abs/2612.05156)|null|
+|**2026-12-03**|**Qure-VL: Long-Tail Automated Radiology Report Generation**|Sahil Sahil et.al.|[2612.04873](http://arxiv.org/abs/2612.04873)|null|
+|**2026-12-02**|**Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation**|Lorenzo Borghi et.al.|[2612.04626](http://arxiv.org/abs/2612.04626)|null|
+|**2026-12-01**|**AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training**|Cheng Wan et.al.|[2612.02892](http://arxiv.org/abs/2612.02892)|null|
+|**2026-12-01**|**DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation**|Harshit Kalra et.al.|[2612.02849](http://arxiv.org/abs/2612.02849)|null|
+|**2026-12-01**|**Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem**|Jiashi Lin et.al.|[2612.02356](http://arxiv.org/abs/2612.02356)|null|
+|**2026-12-01**|**MASTER: Medical Annotation Skills Transferred from Expert Recordings**|Xinliu Zhong et.al.|[2612.02289](http://arxiv.org/abs/2612.02289)|null|
 |**2026-11-30**|**Adaptive Tversky Loss for Improved and Generalizable Medical Image Segmentation**|Yuto Yokoi et.al.|[2611.40871](http://arxiv.org/abs/2611.40871)|null|
 |**2026-11-30**|**Adversarial Vulnerability of Relational Reasoning in LVLMs**|Kawshik Banerjee et.al.|[2611.40527](http://arxiv.org/abs/2611.40527)|null|
 |**2026-11-30**|**Radiological Report Generation as Grounded Set Prediction**|Constantin Seibold et.al.|[2611.40339](http://arxiv.org/abs/2611.40339)|null|
@@ -1359,6 +1392,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation**|Chuang Jia et.al.|[2612.05237](http://arxiv.org/abs/2612.05237)|null|
+|**2026-12-03**|**Pixel2Primitives: Geometry-Aware Reconstruction of Editable Scientific Figures**|Jinhui Yin et.al.|[2612.05044](http://arxiv.org/abs/2612.05044)|null|
+|**2026-12-03**|**Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation**|Eunjin Son et.al.|[2612.04970](http://arxiv.org/abs/2612.04970)|null|
+|**2026-12-03**|**Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning**|Bomin Wei et.al.|[2612.04778](http://arxiv.org/abs/2612.04778)|null|
+|**2026-12-02**|**Remembering Faces for Long-Range Human Tracking**|Václav Knapp et.al.|[2612.04681](http://arxiv.org/abs/2612.04681)|null|
+|**2026-12-02**|**CELESTE: Grounding Concept-Based Explanations in What the Classifier Sees**|Eleonora Poeta et.al.|[2612.03950](http://arxiv.org/abs/2612.03950)|null|
+|**2026-12-02**|**Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3**|Jiahao Nie et.al.|[2612.03468](http://arxiv.org/abs/2612.03468)|null|
+|**2026-12-02**|**FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation**|Yifan Zhang et.al.|[2612.03399](http://arxiv.org/abs/2612.03399)|null|
+|**2026-12-02**|**Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation**|Zongze Wu et.al.|[2612.03261](http://arxiv.org/abs/2612.03261)|null|
+|**2026-12-02**|**Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations**|Yejie Guo et.al.|[2612.02971](http://arxiv.org/abs/2612.02971)|null|
 |**2026-11-30**|**SGG: Semantically Grounded Generation for Referring Video Object Segmentation**|Fu Rong et.al.|[2611.40670](http://arxiv.org/abs/2611.40670)|null|
 |**2026-11-29**|**ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation**|Zhanshi Zhu et.al.|[2611.39687](http://arxiv.org/abs/2611.39687)|null|
 |**2026-11-28**|**Generalist vs. Specialist Vision Models for Building Attributes: A Cross-Region Evaluation with Time-Checked Labels**|Seyedeh Mobina Noorani et.al.|[2611.38962](http://arxiv.org/abs/2611.38962)|null|
