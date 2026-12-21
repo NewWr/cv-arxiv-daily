@@ -1,4 +1,4 @@
-## Updated on 2026.12.16
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -17,6 +17,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Eddy-Structured Overturning and Diapycnal Flux over Abyssal Slopes**|Huaiyu Wei et.al.|[2612.29545](http://arxiv.org/abs/2612.29545)|null|
+|**2026-12-17**|**Gaia DR4 Giant-Planet Candidates Preferentially Orbit in the Same Sense as Their Wide Stellar Companions**|Dwaipayan Dubey et.al.|[2612.28484](http://arxiv.org/abs/2612.28484)|null|
+|**2026-12-17**|**Probing effective quantum gravity with quasiperiodic oscillations**|Sardor Murodov et.al.|[2612.27934](http://arxiv.org/abs/2612.27934)|null|
+|**2026-12-16**|**kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation**|Philipp Hartmann et.al.|[2612.27176](http://arxiv.org/abs/2612.27176)|null|
+|**2026-12-15**|**From Macroscopic Congestion to Microscopic Lane-Change Decisions: A Pigouvian-Inspired Coordination Framework**|Kexin Wang et.al.|[2612.23725](http://arxiv.org/abs/2612.23725)|null|
+|**2026-12-14**|**Observational Evidence for Magnetohydrodynamic Rossby Waves in the Sun**|Krishnendu Mandal et.al.|[2612.22887](http://arxiv.org/abs/2612.22887)|null|
+|**2026-12-10**|**An easy iterative method for highly accurate Computation of Arctangents and Number Pi**|Alois Schiessl et.al.|[2612.21370](http://arxiv.org/abs/2612.21370)|null|
+|**2026-12-14**|**A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab**|Steven Giacalone et.al.|[2612.17747](http://arxiv.org/abs/2612.17747)|null|
+|**2026-12-10**|**Analysis of harmonic mode content in eccentric extreme-mass-ratio-inspiral waveform models**|Brian Sheridan et.al.|[2612.17695](http://arxiv.org/abs/2612.17695)|null|
 |**2026-12-10**|**Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS**|Bin Liu et.al.|[2612.16048](http://arxiv.org/abs/2612.16048)|null|
 |**2026-12-08**|**Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone**|Hai Zhu et.al.|[2612.13698](http://arxiv.org/abs/2612.13698)|null|
 |**2026-12-08**|**Darboux integrating factors from below: the linear relation of a planar vector field as a residual scheme**|L. G. S. Duarte et.al.|[2612.13481](http://arxiv.org/abs/2612.13481)|null|
@@ -219,12 +228,22 @@
 |**2026-03-29**|**A Possible Mechanism to Explain the Prograde Equatorial Jet of a Jupiter-like Gaseous Giant**|Yuchen Lian et.al.|[2603.27591](http://arxiv.org/abs/2603.27591)|null|
 |**2026-03-31**|**ROLLIN': Rotating globular cluster simulations. I. The kinematic evolution of realistic direct N-body models**|P. Bianchini et.al.|[2603.26195](http://arxiv.org/abs/2603.26195)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## DINO & Self-Supervised ViT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification**|Galadrielle Humblot-Renaux et.al.|[2612.31022](http://arxiv.org/abs/2612.31022)|null|
+|**2026-12-18**|**Off-the-Shelf CLIP and DINOv2 Embeddings for Ocular Age and Gender Estimation**|Mahmoud Alibrahim et.al.|[2612.30668](http://arxiv.org/abs/2612.30668)|null|
+|**2026-12-18**|**Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection**|Yihao Wen et.al.|[2612.30358](http://arxiv.org/abs/2612.30358)|null|
+|**2026-12-18**|**When Frozen Foundation Features Help Geometry: Learning Correspondence with No Extra Inference Cost**|Sebastián Salazar-Colores et.al.|[2612.30120](http://arxiv.org/abs/2612.30120)|null|
+|**2026-12-18**|**MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration**|Ping Chen et.al.|[2612.30009](http://arxiv.org/abs/2612.30009)|null|
+|**2026-12-18**|**Masked Video-Action Prediction**|Zihan Jin et.al.|[2612.29977](http://arxiv.org/abs/2612.29977)|null|
+|**2026-12-18**|**EventVLA: Where Actions Meet the World**|Dian Zhou et.al.|[2612.29910](http://arxiv.org/abs/2612.29910)|null|
+|**2026-12-18**|**Where Concepts Fire: Spatially Grounded Concept Bottleneck Models**|Atharv Nair et.al.|[2612.29859](http://arxiv.org/abs/2612.29859)|null|
+|**2026-12-17**|**DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network**|Jai Bardhan et.al.|[2612.29191](http://arxiv.org/abs/2612.29191)|null|
+|**2026-12-17**|**Juno: a Volumetric Foundation Model for Breast MRI**|Vivien van Veldhuizen et.al.|[2612.29117](http://arxiv.org/abs/2612.29117)|null|
 |**2026-12-10**|**When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO**|Iliya Jafarizadeh et.al.|[2612.16824](http://arxiv.org/abs/2612.16824)|null|
 |**2026-12-10**|**Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction**|Adarsh Kappiyath et.al.|[2612.16728](http://arxiv.org/abs/2612.16728)|null|
 |**2026-12-10**|**Frame-Count Bias in Frame-Level Explanations of Video Models**|Lahiru Nuwan Wijayasingha et.al.|[2612.16523](http://arxiv.org/abs/2612.16523)|null|
@@ -613,12 +632,22 @@
 |**2026-04-13**|**Boxes2Pixels: Learning Defect Segmentation from Noisy SAM Masks**|Camile Lendering et.al.|[2604.11162](http://arxiv.org/abs/2604.11162)|null|
 |**2026-04-13**|**Using Deep Learning Models Pretrained by Self-Supervised Learning for Protein Localization**|Ben Isselmann et.al.|[2604.10970](http://arxiv.org/abs/2604.10970)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Vision Foundation Models
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification**|Galadrielle Humblot-Renaux et.al.|[2612.31022](http://arxiv.org/abs/2612.31022)|null|
+|**2026-12-18**|**ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency**|Samuel Harding et.al.|[2612.29900](http://arxiv.org/abs/2612.29900)|null|
+|**2026-12-18**|**AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception**|He Yao et.al.|[2612.29882](http://arxiv.org/abs/2612.29882)|null|
+|**2026-12-17**|**DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network**|Jai Bardhan et.al.|[2612.29191](http://arxiv.org/abs/2612.29191)|null|
+|**2026-12-17**|**Juno: a Volumetric Foundation Model for Breast MRI**|Vivien van Veldhuizen et.al.|[2612.29117](http://arxiv.org/abs/2612.29117)|null|
+|**2026-12-17**|**Street to Earth: Image Geo-localization with Earth Embedding Fields**|Zichao Zeng et.al.|[2612.28734](http://arxiv.org/abs/2612.28734)|null|
+|**2026-12-17**|**On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs**|Elia Cereda et.al.|[2612.28663](http://arxiv.org/abs/2612.28663)|null|
+|**2026-12-17**|**STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation**|Sagun Singh Shrestha et.al.|[2612.27906](http://arxiv.org/abs/2612.27906)|null|
+|**2026-12-17**|**SynerFuseCT: Synergistic Fusion of Vision Foundation Model and CNN for Osteoporosis Classification in HR-pQCT**|Mohseu Rashid Subah et.al.|[2612.27853](http://arxiv.org/abs/2612.27853)|null|
+|**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|null|
 |**2026-12-10**|**A reliable AI-powered Kaplan-Meier estimator**|Rebecca Farina et.al.|[2612.17321](http://arxiv.org/abs/2612.17321)|null|
 |**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683](http://arxiv.org/abs/2612.15683)|null|
 |**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166](http://arxiv.org/abs/2612.15166)|null|
@@ -956,12 +985,15 @@
 |**2026-04-12**|**ReplicateAnyScene: Zero-Shot Video-to-3D Composition via Textual-Visual-Spatial Alignment**|Mingyu Dong et.al.|[2604.10789](http://arxiv.org/abs/2604.10789)|null|
 |**2026-04-12**|**AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Afford Correspondence**|Jiawei Zhang et.al.|[2604.10579](http://arxiv.org/abs/2604.10579)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Medical Foundation Models
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Juno: a Volumetric Foundation Model for Breast MRI**|Vivien van Veldhuizen et.al.|[2612.29117](http://arxiv.org/abs/2612.29117)|null|
+|**2026-12-15**|**Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification**|Fuping Wu et.al.|[2612.25528](http://arxiv.org/abs/2612.25528)|null|
+|**2026-12-16**|**Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding**|Juntao Jiang et.al.|[2612.18150](http://arxiv.org/abs/2612.18150)|null|
 |**2026-12-08**|**Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation**|Praveenbalaji Rajendran et.al.|[2612.13337](http://arxiv.org/abs/2612.13337)|null|
 |**2026-12-04**|**CLARA-CF: Clinically Localised, Attention-Guided, and Representation Anchored Counterfactuals for Medical Imaging**|Eduardo Silvestre et.al.|[2612.08418](http://arxiv.org/abs/2612.08418)|null|
 |**2026-11-30**|**The Interplay of Demographic Composition and Supervision Budgets in Medical Imaging Foundation Models**|Oscar Jimenez-del-Toro et.al.|[2611.41462](http://arxiv.org/abs/2611.41462)|null|
@@ -1002,12 +1034,22 @@
 |**2026-02-25**|**Axial-Centric Cross-Plane Attention for 3D Medical Image Classification**|Doyoung Park et.al.|[2602.21636](http://arxiv.org/abs/2602.21636)|null|
 |**2026-02-17**|**Foundation Models for Medical Imaging: Status, Challenges, and Directions**|Chuang Niu et.al.|[2602.15913](http://arxiv.org/abs/2602.15913)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Medical Image Deep Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation**|Paul Hoareau et.al.|[2612.30473](http://arxiv.org/abs/2612.30473)|null|
+|**2026-12-18**|**One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding**|Yifei Sun et.al.|[2612.30409](http://arxiv.org/abs/2612.30409)|null|
+|**2026-12-18**|**Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model**|Shuting Xu et.al.|[2612.30321](http://arxiv.org/abs/2612.30321)|null|
+|**2026-12-18**|**Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation**|Md Shihabul Islam Shovo et.al.|[2612.29278](http://arxiv.org/abs/2612.29278)|null|
+|**2026-12-17**|**Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation**|Peibo Song et.al.|[2612.28922](http://arxiv.org/abs/2612.28922)|null|
+|**2026-12-17**|**From Sparse and Missing Labels to Expert-Validated 3D Tumor Masks: An Iterative Semi-Automated Framework for CT**|Venkata Narayana Bommanaboina et.al.|[2612.28685](http://arxiv.org/abs/2612.28685)|null|
+|**2026-12-17**|**AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection**|Minghao Dai et.al.|[2612.27672](http://arxiv.org/abs/2612.27672)|null|
+|**2026-12-16**|**Phase2Patch: Self-Supervised Denoising via Cardiac Quasi-Periodicity in Retinal and Choroidal Laser Doppler Holography**|Yangxufeng Ou et.al.|[2612.27019](http://arxiv.org/abs/2612.27019)|null|
+|**2026-12-15**|**Detect and Mask: A Model-Agnostic Pipeline for Artifact Robustness in H&E Whole-Slide Images**|João D. S. Marques et.al.|[2612.25650](http://arxiv.org/abs/2612.25650)|null|
+|**2026-12-15**|**Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification**|Fuping Wu et.al.|[2612.25528](http://arxiv.org/abs/2612.25528)|null|
 |**2026-12-10**|**Label-Efficient Few-Shot Adaptation of Foundation Models**|Anastasiia Rozhyna et.al.|[2612.16493](http://arxiv.org/abs/2612.16493)|null|
 |**2026-12-09**|**Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation**|Amin Golnari et.al.|[2612.15184](http://arxiv.org/abs/2612.15184)|null|
 |**2026-12-09**|**Evaluation of nnU-Net for FCD II Lesion Segmentation in FLAIR MRI**|Yassien Tawfik et.al.|[2612.15165](http://arxiv.org/abs/2612.15165)|null|
@@ -1441,12 +1483,22 @@
 |**2026-04-14**|**DeferredSeg: A Multi-Expert Deferral Framework for Trustworthy Medical Image Segmentation**|Qiuyu Tian et.al.|[2604.12411](http://arxiv.org/abs/2604.12411)|null|
 |**2026-04-13**|**MedConcept: Unsupervised Concept Discovery for Interpretability in Medical VLMs**|Md Rakibul Haque et.al.|[2604.11868](http://arxiv.org/abs/2604.11868)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## SAM / Promptable Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge**|Beomjin Ahn et.al.|[2612.31126](http://arxiv.org/abs/2612.31126)|null|
+|**2026-12-17**|**Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation**|Qi Song et.al.|[2612.29075](http://arxiv.org/abs/2612.29075)|null|
+|**2026-12-17**|**Your Large Vision-Language Model Already Knows How to Localize Changes**|Jae-Woo Kim et.al.|[2612.28977](http://arxiv.org/abs/2612.28977)|null|
+|**2026-12-17**|**Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification**|Kaouther Mouheb et.al.|[2612.28298](http://arxiv.org/abs/2612.28298)|null|
+|**2026-12-17**|**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls**|Prakrut Patel et.al.|[2612.27925](http://arxiv.org/abs/2612.27925)|null|
+|**2026-12-16**|**Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation**|Wei Liu et.al.|[2612.27440](http://arxiv.org/abs/2612.27440)|null|
+|**2026-12-16**|**Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names**|Benjamin Hamm et.al.|[2612.26666](http://arxiv.org/abs/2612.26666)|null|
+|**2026-12-16**|**Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models**|Zimo Xu et.al.|[2612.26381](http://arxiv.org/abs/2612.26381)|null|
+|**2026-12-16**|**LeakChain: Detecting Sensitive Data Leakage Across Distributed Serverless Applications**|Maryam Rostamipoor et.al.|[2612.26063](http://arxiv.org/abs/2612.26063)|null|
+|**2026-12-16**|**VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation**|Ziqi Zhao et.al.|[2612.25894](http://arxiv.org/abs/2612.25894)|null|
 |**2026-12-09**|**RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding**|Bingxuan Li et.al.|[2612.15093](http://arxiv.org/abs/2612.15093)|null|
 |**2026-12-09**|**EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis**|Bo Xu et.al.|[2612.14933](http://arxiv.org/abs/2612.14933)|null|
 |**2026-12-09**|**MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization**|Yifan Luo et.al.|[2612.14860](http://arxiv.org/abs/2612.14860)|null|
@@ -1807,7 +1859,7 @@
 |**2026-04-14**|**Bootstrapping Video Semantic Segmentation Model via Distillation-assisted Test-Time Adaptation**|Jihun Kim et.al.|[2604.10950](http://arxiv.org/abs/2604.10950)|null|
 |**2026-04-12**|**Self-supervised Pretraining of Cell Segmentation Models**|Kaden Stillwagon et.al.|[2604.10609](http://arxiv.org/abs/2604.10609)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
