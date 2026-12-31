@@ -2,13 +2,18 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## CLIP Prompt Learning
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Loops, cusps and minimum peak specific charge for circular orbit reversal in a corotating dipole field**|Nahiz Hestaphin et.al.|[2612.44263](http://arxiv.org/abs/2612.44263)|null|
+|**2026-12-27**|**Counting Reservoirs in Permutations**|Aurora Hiveley et.al.|[2612.43688](http://arxiv.org/abs/2612.43688)|null|
+|**2026-12-27**|**Full asymptotic expansion of the harmonic Berezin transform on the half-space with vertical weights**|Jaroslav Bradík et.al.|[2612.43517](http://arxiv.org/abs/2612.43517)|null|
+|**2026-12-26**|**How Does Radiative Cooling Modify Jet Efficiency in Magnetically Arrested Disks?**|Akshay Singh et.al.|[2612.42849](http://arxiv.org/abs/2612.42849)|null|
+|**2026-12-25**|**Periodic orbits and their gravitational waveforms in a Kerr--MOG black hole**|Deshui Cao et.al.|[2612.41981](http://arxiv.org/abs/2612.41981)|null|
 |**2026-12-24**|**Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing**|Takuto Narita et.al.|[2612.40348](http://arxiv.org/abs/2612.40348)|null|
 |**2026-12-22**|**Energy Extraction and Hotspot Imaging Driven by Magnetic Reconnection in Rotating Hairy Horndeski Black Holes**|Shi-Hao Wang et.al.|[2612.37430](http://arxiv.org/abs/2612.37430)|null|
 |**2026-12-22**|**Singular parametric integration**|Oliver Schnetz et.al.|[2612.37029](http://arxiv.org/abs/2612.37029)|null|
@@ -230,6 +235,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching**|Luca Scharr et.al.|[2612.49134](http://arxiv.org/abs/2612.49134)|null|
+|**2026-12-29**|**Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy**|Yanwei Huang et.al.|[2612.45812](http://arxiv.org/abs/2612.45812)|null|
+|**2026-12-29**|**MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging**|Jieyun Bai et.al.|[2612.45707](http://arxiv.org/abs/2612.45707)|null|
+|**2026-12-28**|**False Certainty in Generative Image Compression: Rate-Distortion-Risk and Certified Deployment**|Nikolay I. Kalmykov et.al.|[2612.45547](http://arxiv.org/abs/2612.45547)|null|
+|**2026-12-28**|**Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles**|Alex Saraev et.al.|[2612.45350](http://arxiv.org/abs/2612.45350)|null|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997](http://arxiv.org/abs/2612.44997)|null|
+|**2026-12-28**|**The Spectral Shortcut Trap: Why End-to-End Latent Diffusion Lowers Loss but Hurts Generation**|Yigui Feng et.al.|[2612.44225](http://arxiv.org/abs/2612.44225)|null|
+|**2026-12-27**|**DRAFTER: Text-Guided Diffusion for Architectural Form Generation with Performance-Driven Refinement via LLM Reparameterization and Evolved Surrogate Models**|Evgenii Maslov et.al.|[2612.43595](http://arxiv.org/abs/2612.43595)|null|
+|**2026-12-26**|**World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics**|Kaixiang Shu et.al.|[2612.42651](http://arxiv.org/abs/2612.42651)|null|
+|**2026-12-25**|**Adaptive Semantic Token Communication for Image Transmission with Generative Completion**|Zhiyuan Xi et.al.|[2612.42184](http://arxiv.org/abs/2612.42184)|null|
 |**2026-12-24**|**Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs**|Recep Kerem Çelik et.al.|[2612.41268](http://arxiv.org/abs/2612.41268)|null|
 |**2026-12-24**|**Depth beats Breadth: Rethinking Data Curation for SSL**|Nick Lechtenboerger et.al.|[2612.40846](http://arxiv.org/abs/2612.40846)|null|
 |**2026-12-23**|**Clarus: Semantically Grounded Targets for Masked Image Modeling**|Gabriel Y. Arteaga et.al.|[2612.39192](http://arxiv.org/abs/2612.39192)|null|
@@ -642,6 +657,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability**|Deyu Chen et.al.|[2612.47253](http://arxiv.org/abs/2612.47253)|null|
+|**2026-12-29**|**Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference**|Yang Song et.al.|[2612.46814](http://arxiv.org/abs/2612.46814)|null|
+|**2026-12-29**|**Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence**|Wen Guo et.al.|[2612.46534](http://arxiv.org/abs/2612.46534)|null|
+|**2026-12-29**|**V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming**|Haochen Liu et.al.|[2612.46069](http://arxiv.org/abs/2612.46069)|null|
+|**2026-12-28**|**Beyond Invariance: Learning Typed Multiview Representations**|Ashley Leung et.al.|[2612.45388](http://arxiv.org/abs/2612.45388)|null|
+|**2026-12-28**|**Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles**|Alex Saraev et.al.|[2612.45350](http://arxiv.org/abs/2612.45350)|null|
+|**2026-12-28**|**Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines**|Hadi Alsibassi et.al.|[2612.45329](http://arxiv.org/abs/2612.45329)|null|
+|**2026-12-27**|**3DPoV: Improving 3D understanding via Patch Ordering on Videos**|Ioana Simion et.al.|[2612.43730](http://arxiv.org/abs/2612.43730)|null|
+|**2026-12-27**|**VGN: Value-Guided Navigation from RGB for Robot Motion Planning**|Md. Al-Masrur Khan et.al.|[2612.43132](http://arxiv.org/abs/2612.43132)|null|
+|**2026-12-25**|**Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification**|Zunjie Xiao et.al.|[2612.41752](http://arxiv.org/abs/2612.41752)|null|
 |**2026-12-24**|**Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models**|Ritvij Sharma et.al.|[2612.41059](http://arxiv.org/abs/2612.41059)|null|
 |**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950](http://arxiv.org/abs/2612.40950)|null|
 |**2026-12-24**|**EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation**|Chaofan Ma et.al.|[2612.40684](http://arxiv.org/abs/2612.40684)|null|
@@ -1003,6 +1028,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-25**|**Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification**|Zunjie Xiao et.al.|[2612.41752](http://arxiv.org/abs/2612.41752)|null|
 |**2026-12-24**|**Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models**|Ritvij Sharma et.al.|[2612.41059](http://arxiv.org/abs/2612.41059)|null|
 |**2026-12-24**|**When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging**|Elodie Germani et.al.|[2612.40841](http://arxiv.org/abs/2612.40841)|null|
 |**2026-12-21**|**The deepest stage of masked-autoencoder 3D U-Nets is dead or bypassed: implications for medical image foundation models**|Ricky Walsh et.al.|[2612.34598](http://arxiv.org/abs/2612.34598)|null|
@@ -1053,6 +1079,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis**|Xuhui Song et.al.|[2612.47923](http://arxiv.org/abs/2612.47923)|null|
+|**2026-12-30**|**ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images**|Junyu Lu et.al.|[2612.47583](http://arxiv.org/abs/2612.47583)|null|
+|**2026-12-29**|**Region-Weighted Full-Volume 3D Regression for Medical Image Translation Across Contrast, Modality, and Sequence**|Shao-Yang Hung et.al.|[2612.46702](http://arxiv.org/abs/2612.46702)|null|
+|**2026-12-29**|**MedRule: Rethinking rule-based medical image analysis in the era of large language models**|Chulong Zhang et.al.|[2612.45907](http://arxiv.org/abs/2612.45907)|null|
+|**2026-12-29**|**Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis**|Kumar Abhishek et.al.|[2612.45735](http://arxiv.org/abs/2612.45735)|null|
+|**2026-12-28**|**MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation**|Zhiqin Zhu et.al.|[2612.44859](http://arxiv.org/abs/2612.44859)|null|
+|**2026-12-27**|**Few-Shot Backdoors in Radiology Report Generation**|Johnpaul Ogah et.al.|[2612.43089](http://arxiv.org/abs/2612.43089)|null|
+|**2026-12-26**|**Self-Training with Confidence-Filtered Pseudo-Labels for Domain-Adapted Breast MRI Lesion Segmentation**|Neel Kanwal et.al.|[2612.43027](http://arxiv.org/abs/2612.43027)|null|
+|**2026-12-26**|**ReGaze: Reusable Gaze Memory for Hypothesis-Evidence Dual-Query Radiology Report Generation**|Tao Yang et.al.|[2612.43016](http://arxiv.org/abs/2612.43016)|null|
+|**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[2612.42455](http://arxiv.org/abs/2612.42455)|null|
 |**2026-12-24**|**MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation**|Haichao Du et.al.|[2612.40579](http://arxiv.org/abs/2612.40579)|null|
 |**2026-12-24**|**Shape-and-Boundary-Aware Mamba with Multi-Phase Dynamic Scanning for Diffuse Chorioretinal Atrophy Lesion Segmentation**|Yancheng Mo et.al.|[2612.40491](http://arxiv.org/abs/2612.40491)|null|
 |**2026-12-24**|**Geometry-Consistent Multimodal Abdominal Image Registration with Structural-Prior-Guided Pre-alignment**|Quanhai Bai et.al.|[2612.40438](http://arxiv.org/abs/2612.40438)|null|
@@ -1510,6 +1546,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain**|Anoop A et.al.|[2612.48063](http://arxiv.org/abs/2612.48063)|null|
+|**2026-12-29**|**GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement**|Qiyang Yu et.al.|[2612.46537](http://arxiv.org/abs/2612.46537)|null|
+|**2026-12-29**|**Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence**|Wen Guo et.al.|[2612.46534](http://arxiv.org/abs/2612.46534)|null|
+|**2026-12-29**|**Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets**|Thanadon Piboonthummasak et.al.|[2612.46131](http://arxiv.org/abs/2612.46131)|null|
+|**2026-12-29**|**MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion**|Dong-Geol Lee et.al.|[2612.46093](http://arxiv.org/abs/2612.46093)|null|
+|**2026-12-28**|**Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks**|Omm Swarup et.al.|[2612.45566](http://arxiv.org/abs/2612.45566)|null|
+|**2026-12-28**|**MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation**|Zhiqin Zhu et.al.|[2612.44859](http://arxiv.org/abs/2612.44859)|null|
+|**2026-12-26**|**FireForge: a visual, node-based toolbox for deploying online MRI reconstruction and processing pipelines**|Zain Aboobacker et.al.|[2612.43046](http://arxiv.org/abs/2612.43046)|null|
+|**2026-12-25**|**Materialist: From Baked Appearance to Editable 3D Assets**|Xin Yang et.al.|[2612.41872](http://arxiv.org/abs/2612.41872)|null|
+|**2026-12-25**|**Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library**|Jie Cao et.al.|[2612.41793](http://arxiv.org/abs/2612.41793)|null|
 |**2026-12-24**|**Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems**|Xiao Song et.al.|[2612.40858](http://arxiv.org/abs/2612.40858)|null|
 |**2026-12-22**|**AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis**|Hari Mohan Rai et.al.|[2612.40784](http://arxiv.org/abs/2612.40784)|null|
 |**2026-12-24**|**EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation**|Chaofan Ma et.al.|[2612.40684](http://arxiv.org/abs/2612.40684)|null|
