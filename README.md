@@ -1,4 +1,4 @@
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -17,6 +17,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Light Deflection and Kerr Frame Dragging from a Chiral Description of Spinning Sources**|Bai-cheng Zhang et.al.|[2612.50519](http://arxiv.org/abs/2612.50519)|null|
+|**2026-12-31**|**Progress-Aware Action Generation and Selection for Web Agents**|Joonhyun Jeong et.al.|[2612.49652](http://arxiv.org/abs/2612.49652)|null|
 |**2026-12-28**|**Loops, cusps and minimum peak specific charge for circular orbit reversal in a corotating dipole field**|Nahiz Hestaphin et.al.|[2612.44263](http://arxiv.org/abs/2612.44263)|null|
 |**2026-12-27**|**Counting Reservoirs in Permutations**|Aurora Hiveley et.al.|[2612.43688](http://arxiv.org/abs/2612.43688)|null|
 |**2026-12-27**|**Full asymptotic expansion of the harmonic Berezin transform on the half-space with vertical weights**|Jaroslav Bradík et.al.|[2612.43517](http://arxiv.org/abs/2612.43517)|null|
@@ -239,12 +241,16 @@
 |**2026-03-29**|**A Possible Mechanism to Explain the Prograde Equatorial Jet of a Jupiter-like Gaseous Giant**|Yuchen Lian et.al.|[2603.27591](http://arxiv.org/abs/2603.27591)|null|
 |**2026-03-31**|**ROLLIN': Rotating globular cluster simulations. I. The kinematic evolution of realistic direct N-body models**|P. Bianchini et.al.|[2603.26195](http://arxiv.org/abs/2603.26195)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## DINO & Self-Supervised ViT
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models**|Ciem Cornelissen et.al.|[2612.51122](http://arxiv.org/abs/2612.51122)|null|
+|**2026-12-31**|**Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts**|Andrzej Bedychaj et.al.|[2612.50315](http://arxiv.org/abs/2612.50315)|null|
+|**2026-12-31**|**UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation**|Haoyu Zheng et.al.|[2612.50087](http://arxiv.org/abs/2612.50087)|null|
+|**2026-12-31**|**Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook**|Kuo-Liang Chung et.al.|[2612.49991](http://arxiv.org/abs/2612.49991)|null|
 |**2026-12-30**|**Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching**|Luca Scharr et.al.|[2612.49134](http://arxiv.org/abs/2612.49134)|null|
 |**2026-12-29**|**Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy**|Yanwei Huang et.al.|[2612.45812](http://arxiv.org/abs/2612.45812)|null|
 |**2026-12-29**|**MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging**|Jieyun Bai et.al.|[2612.45707](http://arxiv.org/abs/2612.45707)|null|
@@ -663,7 +669,7 @@
 |**2026-04-13**|**Boxes2Pixels: Learning Defect Segmentation from Noisy SAM Masks**|Camile Lendering et.al.|[2604.11162](http://arxiv.org/abs/2604.11162)|null|
 |**2026-04-13**|**Using Deep Learning Models Pretrained by Self-Supervised Learning for Protein Localization**|Ben Isselmann et.al.|[2604.10970](http://arxiv.org/abs/2604.10970)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## Vision Foundation Models
 
@@ -1036,7 +1042,7 @@
 |**2026-04-12**|**ReplicateAnyScene: Zero-Shot Video-to-3D Composition via Textual-Visual-Spatial Alignment**|Mingyu Dong et.al.|[2604.10789](http://arxiv.org/abs/2604.10789)|null|
 |**2026-04-12**|**AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Afford Correspondence**|Jiawei Zhang et.al.|[2604.10579](http://arxiv.org/abs/2604.10579)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## Medical Foundation Models
 
@@ -1089,12 +1095,16 @@
 |**2026-02-25**|**Axial-Centric Cross-Plane Attention for 3D Medical Image Classification**|Doyoung Park et.al.|[2602.21636](http://arxiv.org/abs/2602.21636)|null|
 |**2026-02-17**|**Foundation Models for Medical Imaging: Status, Challenges, and Directions**|Chuang Niu et.al.|[2602.15913](http://arxiv.org/abs/2602.15913)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## Medical Image Deep Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks**|Xin Xing et.al.|[2612.51005](http://arxiv.org/abs/2612.51005)|null|
+|**2026-12-31**|**Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis**|Paraskevas Pegios et.al.|[2612.50884](http://arxiv.org/abs/2612.50884)|null|
+|**2026-12-31**|**The Return of Classical Operators: Medical Image Segmentation in the LLM Era**|Qing Xu et.al.|[2612.50249](http://arxiv.org/abs/2612.50249)|null|
+|**2026-12-31**|**SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models**|Shrinidhi Sridhar et.al.|[2612.50182](http://arxiv.org/abs/2612.50182)|null|
 |**2026-12-30**|**PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis**|Xuhui Song et.al.|[2612.47923](http://arxiv.org/abs/2612.47923)|null|
 |**2026-12-30**|**ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images**|Junyu Lu et.al.|[2612.47583](http://arxiv.org/abs/2612.47583)|null|
 |**2026-12-29**|**Region-Weighted Full-Volume 3D Regression for Medical Image Translation Across Contrast, Modality, and Sequence**|Shao-Yang Hung et.al.|[2612.46702](http://arxiv.org/abs/2612.46702)|null|
@@ -1558,12 +1568,13 @@
 |**2026-04-14**|**DeferredSeg: A Multi-Expert Deferral Framework for Trustworthy Medical Image Segmentation**|Qiuyu Tian et.al.|[2604.12411](http://arxiv.org/abs/2604.12411)|null|
 |**2026-04-13**|**MedConcept: Unsupervised Concept Discovery for Interpretability in Medical VLMs**|Md Rakibul Haque et.al.|[2604.11868](http://arxiv.org/abs/2604.11868)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## SAM / Promptable Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**LEGO SAM: Segment Any LEGO Model through Chain of Disassembly**|Jiahao Ge et.al.|[2612.51139](http://arxiv.org/abs/2612.51139)|null|
 |**2026-12-30**|**Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain**|Anoop A et.al.|[2612.48063](http://arxiv.org/abs/2612.48063)|null|
 |**2026-12-29**|**GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement**|Qiyang Yu et.al.|[2612.46537](http://arxiv.org/abs/2612.46537)|null|
 |**2026-12-29**|**Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence**|Wen Guo et.al.|[2612.46534](http://arxiv.org/abs/2612.46534)|null|
@@ -1954,7 +1965,7 @@
 |**2026-04-14**|**Bootstrapping Video Semantic Segmentation Model via Distillation-assisted Test-Time Adaptation**|Jihun Kim et.al.|[2604.10950](http://arxiv.org/abs/2604.10950)|null|
 |**2026-04-12**|**Self-supervised Pretraining of Cell Segmentation Models**|Kaden Stillwagon et.al.|[2604.10609](http://arxiv.org/abs/2604.10609)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
